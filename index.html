@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudheer Kumar Cheruku, author</title>
+<meta name="claude:search" content="An author website with a 3D shelf of four book spines and decorative spines. Scrolling or dragging slides the shelf and turns the chosen book to show its cover; clicking opens a page with the description and buy links. White background, orange titles, large faded side lettering.">
+<meta name="description" content="Books by Sudheer Kumar Cheruku: philosophy, psychology and thrillers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#" id="brand" aria-label="Sudheer Cheruku"><img class="logo-full" src="assets/logo.png" alt="Sudheer Cheruku"><img class="logo-sym" src="assets/logo-symbol.png" alt=""></a>
+  <span class="right"><a class="about-link" id="portfolio-link" href="https://www.behance.net/sudheerche0afd" target="_blank" rel="noopener">Portfolio</a><button type="button" class="about-link" id="about-link">About</button><button type="button" class="about-link" id="contact-link">Contact</button><span class="count" id="count" aria-live="polite"></span></span>
+</header>
+
+<main>
+  <section class="shelf" id="shelf" aria-label="Books by Sudheer Cheruku">
+    <div class="ghost ghost-l" aria-hidden="true">SUDHEER</div>
+    <div class="ghost ghost-r" aria-hidden="true">CHERUKU</div>
+
+    <div class="stage" id="stage"></div>
+
+    <div class="caption">
+      <button class="arrow" id="prev" type="button" aria-label="Previous book">&larr;</button>
+      <div class="cap-text" id="cap">
+        <h1 id="cap-title"></h1>
+        <p id="cap-meta"></p>
+        <p class="cap-hint">Scroll to browse. Click the book to open it</p>
+      </div>
+      <button class="arrow" id="next" type="button" aria-label="Next book">&rarr;</button>
+    </div>
+
+    <ol class="timeline" id="timeline" aria-label="Choose a book"></ol>
+    <p class="foot"><span class="social" id="social"></span><span>&copy; Sudheer Kumar Cheruku. All rights reserved.</span></p>
+  </section>
+</main>
+
+<section class="detail" id="detail" aria-label="Book details" inert>
+  <a class="d-logo" href="#" id="d-logo" aria-label="Back to all books"><img class="logo-full" src="assets/logo.png" alt="Sudheer Cheruku"><img class="logo-sym" src="assets/logo-symbol.png" alt=""></a>
+  <button class="back-btn" id="back" type="button">&larr; All books</button>
+  <div class="d-text">
+    <p class="d-meta" id="d-meta"></p>
+    <h2 id="d-title"></h2>
+    <p class="d-blurb" id="d-blurb"></p>
+    <p class="d-quote" id="d-quote"></p>
+    <div class="d-about" id="d-about"></div>
+    <div class="buy" id="d-buy"></div>
+    <div class="d-nav">
+      <button type="button" id="d-prev">&larr; Previous</button>
+      <button type="button" id="d-next">Next &rarr;</button>
+    </div>
+  </div>
+  <div class="d-cover"><img id="d-img" alt=""></div>
+</section>
+
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
